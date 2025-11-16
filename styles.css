@@ -1,0 +1,551 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    max-width: 100%;
+    margin: 0 auto;
+    overflow-x: auto;
+}
+
+header {
+    text-align: center;
+    color: white;
+    margin-bottom: 40px;
+}
+
+header h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+header p {
+    font-size: 1.1em;
+    opacity: 0.9;
+}
+
+.balls-grid {
+    padding: 5px;
+    margin: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow-x: auto;
+}
+
+.combination-table {
+    border-collapse: collapse;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    margin: 0 auto;
+    /* 정사각형 유지를 위해 width는 JavaScript에서 동적으로 설정 */
+}
+
+.combination-table thead {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+.combination-table th,
+.combination-table td {
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    padding: 2px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.corner-cell {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    width: 45px;
+    height: 45px;
+}
+
+.header-cell {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    width: 45px;
+    height: 45px;
+    position: sticky;
+    z-index: 10;
+}
+
+.header-cell:first-child {
+    left: 0;
+    z-index: 20;
+}
+
+.header-ball {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+    position: relative;
+}
+
+.header-image {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    border-radius: 3px;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 2px;
+}
+
+.header-name {
+    display: none;
+}
+
+.data-cell {
+    width: 45px;
+    height: 45px;
+    position: relative;
+}
+
+.empty-cell {
+    background: #f5f5f5;
+}
+
+.diagonal-cell {
+    position: relative;
+}
+
+.diagonal-cell::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to top right, transparent 45%, rgba(0, 0, 0, 0.2) 50%, transparent 55%);
+    pointer-events: none;
+    z-index: 1;
+}
+
+.combination-cell {
+    background: #fff;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.combination-cell:hover {
+    background: #e8f4f8;
+}
+
+.result-ball {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+}
+
+.result-image {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    border-radius: 3px;
+    transition: transform 0.2s ease;
+}
+
+.result-ball:hover .result-image {
+    transform: scale(1.1);
+}
+
+.result-description {
+    display: none;
+}
+
+.ball-tooltip {
+    position: fixed;
+    background: rgba(0, 0, 0, 0.95);
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    min-width: 250px;
+    max-width: 300px;
+    z-index: 99999;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+    display: none;
+    pointer-events: none;
+    word-wrap: break-word;
+}
+
+.ball-tooltip::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 8px solid transparent;
+}
+
+.ball-tooltip[data-position="top"]::after {
+    top: 100%;
+    border-top-color: rgba(0, 0, 0, 0.95);
+}
+
+.ball-tooltip[data-position="bottom"]::after {
+    bottom: 100%;
+    border-bottom-color: rgba(0, 0, 0, 0.95);
+}
+
+.tooltip-name {
+    font-size: 1.1em;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #ffd700;
+}
+
+.tooltip-description {
+    font-size: 0.9em;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+.tooltip-combination {
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+    font-size: 0.85em;
+}
+
+.tooltip-combination strong {
+    color: #ffd700;
+}
+
+/* 로딩 애니메이션 */
+.loading {
+    text-align: center;
+    color: white;
+    font-size: 1.5em;
+    padding: 50px;
+}
+
+/* 특수 조합 섹션 */
+.special-combinations {
+    margin-top: 60px;
+    padding: 20px;
+}
+
+.special-title {
+    text-align: center;
+    color: white;
+    font-size: 2em;
+    margin-bottom: 30px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.special-combinations-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.special-combination-card {
+    position: relative;
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    overflow: visible;
+    min-height: 150px;
+    z-index: 1;
+}
+
+.special-combination-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+    z-index: 10000;
+}
+
+.special-result {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    min-width: 120px;
+}
+
+.special-result-image {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    padding: 10px;
+    transition: transform 0.3s ease;
+}
+
+.special-combination-card:hover .special-result-image {
+    transform: scale(1.1) rotate(5deg);
+}
+
+.special-result-name {
+    font-size: 1.1em;
+    font-weight: bold;
+    color: #333;
+    text-align: center;
+}
+
+.special-arrow {
+    font-size: 2em;
+    color: #667eea;
+    font-weight: bold;
+}
+
+.special-ingredients {
+    flex: 1;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    font-size: 1em;
+    color: #555;
+}
+
+.ingredient-name {
+    padding: 8px 15px;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    border-radius: 20px;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.ingredient-recipe {
+    padding: 12px 20px;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    border-radius: 25px;
+    font-weight: 500;
+    font-size: 1.05em;
+    line-height: 1.6;
+    color: #333;
+}
+
+.special-tooltip {
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(0, 0, 0, 0.95);
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    min-width: 300px;
+    max-width: 400px;
+    z-index: 9999;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+    margin-bottom: 15px;
+    display: none;
+}
+
+.special-tooltip::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 10px solid transparent;
+    border-top-color: rgba(0, 0, 0, 0.95);
+}
+
+/* 트리 전체 컨테이너 */
+.tree-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 5px;
+    min-height: 100px;
+    overflow-x: auto;
+    overflow-y: visible;
+    position: relative;
+    z-index: 1;
+}
+
+/* 노드 */
+.tree-node {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    min-width: 70px;
+    z-index: 1;
+}
+
+/* 부모 → 자식으로 내려가는 세로선 */
+.tree-node > .tree-children::after {
+    content: '';
+    position: absolute;
+    top: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 2px;
+    height: 20px;
+    background: #667eea;
+    z-index: 2;
+}
+
+/* 볼 */
+.tree-ball {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    z-index: 10;
+    background: white;
+    padding: 2px;
+    border-radius: 4px;
+}
+
+/* 이미지 */
+.tree-image {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    padding: 3px;
+    transition: transform 0.2s ease;
+    cursor: pointer;
+    border: 2px solid rgba(102, 126, 234, 0.3);
+}
+
+.tree-ball:hover .tree-image {
+    transform: scale(1.15);
+    border-color: rgba(102, 126, 234, 0.8);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.tree-name {
+    display: none;
+}
+
+/* 자식 컨테이너 */
+.tree-children {
+    display: flex;
+    gap: 8px;
+    margin-top: 8px;
+    position: relative;
+    justify-content: center;
+    flex-wrap: nowrap;
+    padding-top: 20px;
+    overflow: visible;
+}
+
+/* ⛔ 삭제됨: 가로선 pseudo-element */
+/* .tree-children::before { ... } */
+/* 완전히 삭제해야 함 */
+
+/* 자식 세로선 */
+.tree-branch::before {
+    content: '';
+    position: absolute;
+    top: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 2px;
+    height: 20px;
+    background: #667eea;
+    z-index: 2;
+}
+
+.tree-branch {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    flex: 0 0 auto;
+}
+
+/* DOM 기반 가로선 */
+.tree-hline {
+    position: absolute;
+    top: 0;
+    height: 2px;
+    background: #667eea;
+    z-index: 1;
+}
+
+/* 레벨별 크기 */
+.tree-node-level-1 .tree-image {
+    width: 40px;
+    height: 40px;
+}
+.tree-node-level-2 .tree-image {
+    width: 35px;
+    height: 35px;
+}
+
+
+
+/* 반응형 디자인 */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2em;
+    }
+    
+    .header-cell {
+        width: 80px;
+        height: 80px;
+    }
+    
+    .corner-cell {
+        width: 80px;
+        height: 80px;
+    }
+    
+    .data-cell {
+        width: 80px;
+        height: 80px;
+    }
+    
+    .header-name {
+        font-size: 0.65em;
+    }
+    
+    .result-image {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .ball-tooltip {
+        min-width: 200px;
+        max-width: 250px;
+        font-size: 0.85em;
+    }
+    
+    .special-combinations-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .special-combination-card {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .special-arrow {
+        transform: rotate(90deg);
+    }
+    
+    .special-tooltip {
+        min-width: 250px;
+        max-width: 300px;
+    }
+}

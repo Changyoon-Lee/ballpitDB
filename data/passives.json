@@ -1,0 +1,476 @@
+{
+  "passives": [
+    {
+      "id": "archers_effigy",
+      "name": "궁수의 초상",
+      "description": ["레벨 1\n7 - 12 행마다 160 체력의 돌궁수 아군을 소환한다. 돌궁수들은 볼 피해 면역이며, 적들에게 화살을 쏴 10-20의 피해를 입힌다.", "레벨 2\n7 - 12 행마다 200 체력의 돌궁수 아군을 소환한다. 돌궁수들은 볼 피해 면역이며, 적들에게 화살을 쏴 10-20의 피해를 입힌다.", "레벨 3\n7 - 12 행마다 240 체력의 돌궁수 아군을 소환한다. 돌궁수들은 볼 피해 면역이며, 적들에게 화살을 쏴 10-20의 피해를 입힌다."],
+      "image": "assets/images/passive/archers_effigy.png",
+      "type": "basic",
+      "combination": null
+    },
+    {
+      "id": "artificial_heart",
+      "name": "인공 심장",
+      "description": ["레벨 1\n아군이 100%의 추가 체력을 얻는다.", "레벨 2\n아군이 200%의 추가 체력을 얻는다.", "레벨 3\n아군이 300%의 추가 체력을 얻는다."],
+      "image": "assets/images/passive/artificial_heart.png",
+      "type": "basic",
+      "combination": null
+    },
+    {
+      "id": "baby_rattle",
+      "name": "딸랑이",
+      "description": ["레벨 1\n1.5배만큼의 베이비볼을 얻는 대신 조준이 흐뜨러진다.", "레벨 2\n1.8배만큼의 베이비볼을 얻는 대신 조준이 흐뜨러진다.", "레벨 3\n2.0배만큼의 베이비볼을 얻는 대신 조준이 흐뜨러진다."],
+      "image": "assets/images/passive/baby_rattle.png",
+      "type": "basic",
+      "combination": null
+    },
+    {
+      "id": "bandage_roll",
+      "name": "붕대",
+      "description": ["레벨 1\n체력 회복 시 1-2개의 베이비볼 발사.", "레벨 2\n체력 회복 시 1-3개의 베이비볼 발사.", "레벨 3\n체력 회복 시 2-3개의 베이비볼 발사."],
+      "image": "assets/images/passive/bandage_roll.png",
+      "type": "basic",
+      "combination": null
+    },
+    {
+      "id": "bottled_tornado",
+      "name": "병 속의 회오리",
+      "description": ["레벨 1\n특수 볼을 잡는 즉시, 무작위 방향으로 1 - 3개의 베이비볼을 발사한다.", "레벨 2\n특수 볼을 잡는 즉시, 무작위 방향으로 2 - 3개의 베이비볼을 발사한다.", "레벨 3\n특수 볼을 잡는 즉시, 무작위 방향으로 2 - 4개의 베이비볼을 발사한다."],
+      "image": "assets/images/passive/bottled_tornado.png",
+      "type": "basic",
+      "combination": null
+    },
+    {
+      "id": "breastplate",
+      "name": "흉갑",
+      "description": ["레벨 1\n받는 피해량 10% 감소.", "레벨 2\n받는 피해량 20% 감소.", "레벨 3\n받는 피해량 30% 감소."],
+      "image": "assets/images/passive/breastplate.png",
+      "type": "basic",
+      "combination": null
+    },
+    {
+      "id": "crown_of_thorns",
+      "name": "가시 왕관",
+      "description": ["레벨 1\n근접 거리 피격 시, 근처 2명의 적들을 쓰러뜨린다.", "레벨 2\n근접 거리 피격 시, 근처 3명의 적들을 쓰러뜨린다.", "레벨 3\n근접 거리 피격 시, 근처 4명의 적들을 쓰러뜨린다."],
+      "image": "assets/images/passive/crown_of_thorns.png",
+      "type": "basic",
+      "combination": null
+    },
+    {
+      "id": "cursed_elixir",
+      "name": "저주받은 엘릭서",
+      "description": ["레벨 1\n중독 상태의 적이 죽으면 10% 확률로 240 체력의 좀비로 부활해, 역행하며 적들과 싸운다.", "레벨 2\n중독 상태의 적이 죽으면 15% 확률로 400 체력의 좀비로 부활해, 역행하며 적들과 싸운다.", "레벨 3\n중독 상태의 적이 죽으면 20% 확률로 560 체력의 좀비로 부활해, 역행하며 적들과 싸운다."],
+      "image": "assets/images/passive/cursed_elixir.png",
+      "type": "basic",
+      "combination": null
+    },
+    {
+      "id": "deadeyes_amulet",
+      "name": "명사수의 아뮬렛",
+      "description": ["레벨 1\n치명타 시 10-15의 추가 피해를 입힌다.", "레벨 2\n치명타 시 15-20의 추가 피해를 입힌다.", "레벨 3\n치명타 시 20-25의 추가 피해를 입힌다."],
+      "image": "assets/images/passive/deadeyes_amulet.png",
+      "type": "basic",
+      "combination": null
+    },
+    {
+      "id": "diamond_hilted_dagger",
+      "name": "다이아몬드 장식 단검",
+      "description": ["레벨 1\n적의 전면을 타격할 시 치명타율 20%로 증가.", "레벨 2\n적의 전면을 타격할 시 치명타율 30%로 증가.", "레벨 3\n적의 전면을 타격할 시 치명타율 40%로 증가."],
+      "image": "assets/images/passive/diamond_hilted_dagger.png",
+      "type": "basic",
+      "combination": null
+    },
+    {
+      "id": "dynamite",
+      "name": "다이너마이트",
+      "description": ["레벨 1\n5-10열마다 다이너마이트를 든 적이 생성된다. 해당 적을 쓰러트리면 근처에 200-500의 피해를 입힌다.", "레벨 2\n4-9열마다 다이너마이트를 든 적이 생성된다. 해당 적을 쓰러트리면 근처에 200-500의 피해를 입힌다.", "레벨 3\n3-8열마다 다이너마이트를 든 적이 생성된다. 해당 적을 쓰러트리면 근처에 200-500의 피해를 입힌다."],
+      "image": "assets/images/passive/dynamite.png",
+      "type": "basic",
+      "combination": null
+    },
+    {
+      "id": "emerald_hilted_dagger",
+      "name": "에메랄드 장식 단검",
+      "description": ["레벨 1\n적의 오른쪽을 타격할 시 치명타율 30%로 증가.", "레벨 2\n적의 오른쪽을 타격할 시 치명타율 45%로 증가.", "레벨 3\n적의 오른쪽을 타격할 시 치명타율 60%로 증가."],
+      "image": "assets/images/passive/emerald_hilted_dagger.png",
+      "type": "basic",
+      "combination": null
+    },
+    {
+      "id": "ethereal_cloak",
+      "name": "영계의 망토",
+      "description": ["레벨 1\n볼이 적을 관통해 반대편 끝에 닿을 때까지 25%의 추가 피해를 입힌다.", "레벨 2\n볼이 적을 관통해 반대편 끝에 닿을 때까지 35%의 추가 피해를 입힌다.", "레벨 3\n볼이 적을 관통해 반대편 끝에 닿을 때까지 40%의 추가 피해를 입힌다."],
+      "image": "assets/images/passive/ethereal_cloak.png",
+      "type": "basic",
+      "combination": null
+    },
+    {
+      "id": "everflowing_goblet",
+      "name": "넘쳐 흐르는 잔",
+      "description": ["레벨 1\n최대 체력을 20% 효율로 초과해 회복할 수 있다.", "레벨 2\n최대 체력을 30% 효율로 초과해 회복할 수 있다.", "레벨 3\n최대 체력을 40% 효율로 초과해 회복할 수 있다."],
+      "image": "assets/images/passive/everflowing_goblet.png",
+      "type": "basic",
+      "combination": null
+    },
+    {
+      "id": "eye_of_the_beholder",
+      "name": "보는 자의 눈",
+      "description": ["레벨 1\n피격 시 10% 확률로 회피한다.", "레벨 2\n피격 시 15% 확률로 회피한다.", "레벨 3\n피격 시 20% 확률로 회피한다."],
+      "image": "assets/images/passive/eye_of_the_beholder.png",
+      "type": "basic",
+      "combination": null
+    },
+    {
+      "id": "fleet_feet",
+      "name": "발랄한 발",
+      "description": ["레벨 1\n이동 속도 10% 상승. 발사 중에도 느려지지 않는다.", "레벨 2\n이동 속도 15% 상승. 발사 중에도 느려지지 않는다.", "레벨 3\n이동 속도 20% 상승. 발사 중에도 느려지지 않는다."],
+      "image": "assets/images/passive/fleet_feet.png",
+      "type": "basic",
+      "combination": null
+    },
+    {
+      "id": "frozen_spike",
+      "name": "냉동 고드름",
+      "description": ["레벨 1\n냉동 상태의 적이 냉기를 뿜어 근처에 10-20의 피해를 입힌다.[냉동]", "레벨 2\n냉동 상태의 적이 냉기를 뿜어 근처에 15-25의 피해를 입힌다.", "레벨 3\n냉동 상태의 적이 냉기를 뿜어 근처에 20-30의 피해를 입힌다."],
+      "image": "assets/images/passive/frozen_spike.png",
+      "type": "basic",
+      "combination": null
+    },
+    {
+      "id": "gemspring",
+      "name": "보석샘",
+      "description": ["레벨 1\n7 - 11 행마다 보석샘이 생성된다. 보석샘에 피해를 입히면 경험치 보석을 추가로 드랍한다.", "레벨 2\n6 - 10 행마다 보석샘이 생성된다. 보석샘에 피해를 입히면 경험치 보석을 추가로 드랍한다.", "레벨 3\n5 - 9 행마다 보석샘이 생성된다. 보석샘에 피해를 입히면 경험치 보석을 추가로 드랍한다."],
+      "image": "assets/images/passive/gemspring.png",
+      "type": "basic",
+      "combination": null
+    },
+    {
+      "id": "ghostly_corset",
+      "name": "귀신의 코르셋",
+      "description": ["레벨 1\n볼이 적을 관통하고, 측면 타격 시 20%의 추가 피해를 입힌다.[2]", "레벨 2\n볼이 적을 관통하고, 측면 타격 시 30%의 추가 피해를 입힌다.", "레벨 3\n볼이 적을 관통하고, 측면 타격 시 40%의 추가 피해를 입힌다."],
+      "image": "assets/images/passive/ghostly_corset.png",
+      "type": "basic",
+      "combination": null
+    },
+    {
+      "id": "ghostly_shield",
+      "name": "귀신의 방패",
+      "description": ["레벨 1\n볼이 아군을 관통하며 2의 체력을 회복시킨다.[아군패시브]", "레벨 2\n볼이 아군을 관통하며 3의 체력을 회복시킨다.", "레벨 3\n볼이 아군을 관통하며 4의 체력을 회복시킨다."],
+      "image": "assets/images/passive/ghostly_shield.png",
+      "type": "basic",
+      "combination": null
+    },
+    {
+      "id": "golden_bull",
+      "name": "황금 황소",
+      "description": ["레벨 1\n7 - 11 행마다 400 체력의 황금 황소 아군[아군]이 생성된다. 황금 황소는 분당 10 골드를 모으며, 전진하며 적들을 밀며 공격한다.", "레벨 2\n7 - 11 행마다 600 체력의 황금 황소 아군[아군]이 생성된다. 황금 황소는 분당 14 골드를 모으며, 전진하며 적들을 밀며 공격한다.", "레벨 3\n7 - 11 행마다 800 체력의 황금 황소 아군[아군]이 생성된다. 황금 황소는 분당 18 골드를 모으며, 전진하며 적들을 밀며 공격한다."],
+      "image": "assets/images/passive/golden_bull.png",
+      "type": "basic",
+      "combination": null
+    },
+    {
+      "id": "hand_fan",
+      "name": "손부채",
+      "description": ["레벨 1\n같은 열의 모든 적을 50% 둔화시킨다.", "레벨 2\n같은 열의 모든 적을 60% 둔화시킨다.", "레벨 3\n같은 열의 모든 적을 70% 둔화시킨다."],
+      "image": "assets/images/passive/hand_fan.png",
+      "type": "basic",
+      "combination": null
+    },
+    {
+      "id": "hand_mirror",
+      "name": "손거울",
+      "description": ["레벨 1\n투사체에 피격 시 50% 확률로 튕겨내, 적을 맞출 시 20 - 40의 피해를 입힌다.", "레벨 2\n투사체에 피격 시 50% 확률로 튕겨내, 적을 맞출 시 30 - 60의 피해를 입힌다.", "레벨 3\n투사체에 피격 시 50% 확률로 튕겨내, 적을 맞출 시 40 - 80의 피해를 입힌다."],
+      "image": "assets/images/passive/hand_mirror.png",
+      "type": "basic",
+      "combination": null
+    },
+    {
+      "id": "healers_effigy",
+      "name": "회복사의 초상",
+      "description": ["레벨 1\n7 - 12 행마다 100 체력의 아군[아군] 돌회복사가 생성된다. 돌회복사는 플레이어 체력을 분당 10 회복시킨다. 볼 피해 면역이며, 전진하며 적들을 막고 타격한다.", "레벨 2\n7 - 12 행마다 130 체력의 아군 돌회복사가 생성된다. 돌회복사는 플레이어 체력을 분당 15 회복시킨다. 볼 피해 면역이며, 전진하며 적들을 막고 타격한다.", "레벨 3\n7 - 12 행마다 160 체력의 아군 돌회복사가 생성된다. 돌회복사는 플레이어 체력을 분당 20 회복시킨다. 볼 피해 면역이며, 전진하며 적들을 막고 타격한다."],
+      "image": "assets/images/passive/healers_effigy.png",
+      "type": "basic",
+      "combination": null
+    },
+    {
+      "id": "hourglass",
+      "name": "모래시계",
+      "description": ["레벨 1\n모든 볼이 150%의 피해를 입히나, 튕겨나갈 때마다 30%씩 감소한다(최소 50%).", "레벨 2\n모든 볼이 200%의 피해를 입히나, 튕겨나갈 때마다 30%씩 감소한다(최소 60%).", "레벨 3\n모든 볼이 200%의 피해를 입히나, 튕겨나갈 때마다 25%씩 감소한다(최소 60%)."],
+      "image": "assets/images/passive/hourglass.png",
+      "type": "basic",
+      "combination": null
+    },
+    {
+      "id": "kiss_of_death",
+      "name": "죽음의 키스",
+      "description": ["레벨 1\n적의 매혹이 풀릴 시, 10% 확률로 사망한다.[매혹]", "레벨 2\n적의 매혹이 풀릴 시, 15% 확률로 사망한다.", "레벨 3\n적의 매혹이 풀릴 시, 20% 확률로 사망한다."],
+      "image": "assets/images/passive/kiss_of_death.png",
+      "type": "basic",
+      "combination": null
+    },
+    {
+      "id": "lovers_quiver",
+      "name": "연인의 화살통",
+      "description": ["레벨 1\n투사체 피격 시, 40% 확률로 피해를 입는 대신 체력을 1 회복한다.", "레벨 2\n투사체 피격 시, 60% 확률로 피해를 입는 대신 체력을 1 회복한다.", "레벨 3\n투사체 피격 시, 80% 확률로 피해를 입는 대신 체력을 1 회복한다."],
+      "image": "assets/images/passive/lovers_quiver.png",
+      "type": "basic",
+      "combination": null
+    },
+    {
+      "id": "magic_staff",
+      "name": "마법 지팡이",
+      "description": ["레벨 1\n범위 공격(지진, 레이저, 번개 등) 피해량 20% 증가.", "레벨 2\n범위 공격(지진, 레이저, 번개 등) 피해량 35% 증가.", "레벨 3\n범위 공격(지진, 레이저, 번개 등) 피해량 50% 증가."],
+      "image": "assets/images/passive/magic_staff.png",
+      "type": "basic",
+      "combination": null
+    },
+    {
+      "id": "magnet",
+      "name": "자석",
+      "description": ["레벨 1\n아이템 입수 및 볼 잡기 범위가 1.0 타일 증가한다.", "레벨 2\n아이템 입수 및 볼 잡기 범위가 1.5 타일 증가한다.", "레벨 3\n아이템 입수 및 볼 잡기 범위가 2.0 타일 증가한다."],
+      "image": "assets/images/passive/magnet.png",
+      "type": "basic",
+      "combination": null
+    },
+    {
+      "id": "midnight_oil",
+      "name": "자정유",
+      "description": ["레벨 1\n볼이 불타는 적을 타격할 시, 다음 타격에 10-20의 추가 화염 피해를 입힌다.[화염]", "레벨 2\n볼이 불타는 적을 타격할 시, 다음 타격에 15-25의 추가 화염 피해를 입힌다.", "레벨 3\n볼이 불타는 적을 타격할 시, 다음 타격에 20-30의 추가 화염 피해를 입힌다."],
+      "image": "assets/images/passive/midnight_oil.png",
+      "type": "basic",
+      "combination": null
+    },
+    {
+      "id": "pressure_valve",
+      "name": "고압 밸브",
+      "description": ["레벨 1\n적들이 사망 시 폭발해, 근처에 20-30의 피해를 입힌다.", "레벨 2\n적들이 사망 시 폭발해, 근처에 30-40의 피해를 입힌다.", "레벨 3\n적들이 사망 시 폭발해, 근처에 40-50의 피해를 입힌다."],
+      "image": "assets/images/passive/pressure_valve.png",
+      "type": "basic",
+      "combination": null
+    },
+    {
+      "id": "protective_charm",
+      "name": "보호의 부적",
+      "description": ["레벨 1\n피해를 한 번 무효화하는 보호막을 얻는다. 쿨타임 60 초.", "레벨 2\n피해를 한 번 무효화하는 보호막을 얻는다. 쿨타임 50 초.", "레벨 3\n피해를 한 번 무효화하는 보호막을 얻는다. 쿨타임 40 초."],
+      "image": "assets/images/passive/protective_charm.png",
+      "type": "basic",
+      "combination": null
+    },
+    {
+      "id": "radiant_feather",
+      "name": "찬란한 깃털",
+      "description": ["레벨 1\n볼 발사 속도 20% 상승. 대신 플레이어는 발사할 때마다 뒤로 밀려난다.", "레벨 2\n볼 발사 속도 30% 상승. 대신 플레이어는 발사할 때마다 뒤로 밀려난다.", "레벨 3\n볼 발사 속도 40% 상승. 대신 플레이어는 발사할 때마다 뒤로 밀려난다."],
+      "image": "assets/images/passive/radiant_feather.png",
+      "type": "basic",
+      "combination": null
+    },
+    {
+      "id": "reachers_spear",
+      "name": "도달자의 창",
+      "description": ["레벨 1\n플레이어와 같은 열의 적 타격 시 치명타율 20%로 증가.", "레벨 2\n플레이어와 같은 열의 적 타격 시 치명타율 30%로 증가.", "레벨 3\n플레이어와 같은 열의 적 타격 시 치명타율 40%로 증가."],
+      "image": "assets/images/passive/reachers_spear.png",
+      "type": "basic",
+      "combination": null
+    },
+    {
+      "id": "rubber_headband",
+      "name": "고무 머리띠",
+      "description": ["레벨 1\n모든 볼이 70% 속도로 발사되며, 튕길 때마다 20% 빨라진다(최대 200%).", "레벨 2\n모든 볼이 70% 속도로 발사되며, 튕길 때마다 25% 빨라진다(최대 250%).", "레벨 3\n모든 볼이 70% 속도로 발사되며, 튕길 때마다 30% 빨라진다(최대 300%)."],
+      "image": "assets/images/passive/rubber_headband.png",
+      "type": "basic",
+      "combination": null
+    },
+    {
+      "id": "ruby_hilted_dagger",
+      "name": "루비장식 단검",
+      "description": ["레벨 1\n적의 등을 타격할 시 치명타율 15%로 증가.", "레벨 2\n적의 등을 타격할 시 치명타율 25%로 증가.", "레벨 3\n적의 등을 타격할 시 치명타율 35%로 증가."],
+      "image": "assets/images/passive/ruby_hilted_dagger.png",
+      "type": "basic",
+      "combination": null
+    },
+    {
+      "id": "sapphire_hilted_dagger",
+      "name": "사파이어 장식 단검",
+      "description": ["레벨 1\n적의 왼쪽을 타격할 시 치명타율 30%까지 증가.", "레벨 2\n적의 왼쪽을 타격할 시 치명타율 45%까지 증가.", "레벨 3\n적의 왼쪽을 타격할 시 치명타율 60%까지 증가."],
+      "image": "assets/images/passive/sapphire_hilted_dagger.png",
+      "type": "basic",
+      "combination": null
+    },
+    {
+      "id": "shortbow",
+      "name": "단궁",
+      "description": ["레벨 1\n발사 속도 15% 상승", "레벨 2\n발사 속도 20% 상승", "레벨 3\n발사 속도 25% 상승"],
+      "image": "assets/images/passive/shortbow.png",
+      "type": "basic",
+      "combination": null
+    },
+    {
+      "id": "silver_blindfold",
+      "name": "은 안대",
+      "description": ["레벨 1\n실명한 적 타격 시 치명타율 20%로 증가.[실명]", "레벨 2\n실명한 적 타격 시 치명타율 30%로 증가.", "레벨 3\n실명한 적 타격 시 치명타율 40%로 증가."],
+      "image": "assets/images/passive/silver_blindfold.png",
+      "type": "basic",
+      "combination": null
+    },
+    {
+      "id": "silver_bullet",
+      "name": "은 탄환",
+      "description": ["레벨 1\n볼이 벽에 닿기 전까지 20%의 추가 피해를 입힌다.", "레벨 2\n볼이 벽에 닿기 전까지 25%의 추가 피해를 입힌다.", "레벨 3\n볼이 벽에 닿기 전까지 30%의 추가 피해를 입힌다."],
+      "image": "assets/images/passive/silver_bullet.png",
+      "type": "basic",
+      "combination": null
+    },
+    {
+      "id": "slingshot",
+      "name": "새총",
+      "description": ["레벨 1\n보석 입수 시 25% 확률로 베이비볼을 발사한다.", "레벨 2\n보석 입수 시 50% 확률로 베이비볼을 발사한다.", "레벨 3\n보석 입수 시 75% 확률로 베이비볼을 발사한다."],
+      "image": "assets/images/passive/slingshot.png",
+      "type": "basic",
+      "combination": null
+    },
+    {
+      "id": "spiked_collar",
+      "name": "가시 목걸이",
+      "description": ["레벨 1\n적의 근접 공격 범위에 들어갈 때, 한 번 30-50의 피해를 입힌다.", "레벨 2\n적의 근접 공격 범위에 들어갈 때, 한 번 45-80의 피해를 입힌다.", "레벨 3\n적의 근접 공격 범위에 들어갈 때, 한 번 60-100의 피해를 입힌다."],
+      "image": "assets/images/passive/spiked_collar.png",
+      "type": "basic",
+      "combination": null
+    },
+    {
+      "id": "stone_effigy",
+      "name": "돌의 초상",
+      "description": ["레벨 1\n7 - 12 행마다 200 체력의 아군[아군] 돌병사가 생성된다. 돌병사는 볼 피해 면역이며, 전진하며 적들을 막고 타격한다.", "레벨 2\n7 - 12 행마다 250 체력의 아군 돌병사가 생성된다. 돌병사는 볼 피해 면역이며, 전진하며 적들을 막고 타격한다.", "레벨 3\n7 - 12 행마다 300 체력의 아군 돌병사가 생성된다. 돌병사는 볼 피해 면역이며, 전진하며 적들을 막고 타격한다."],
+      "image": "assets/images/passive/stone_effigy.png",
+      "type": "basic",
+      "combination": null
+    },
+    {
+      "id": "traitors_cowl",
+      "name": "배반의 고깔",
+      "description": ["레벨 1\n플레이어 볼이 돌 아군에게 피해를 입히지만, 플레이어 체력을 2 회복시킨다.[아군패시브]", "레벨 2\n플레이어 볼이 돌 아군에게 피해를 입히지만, 플레이어 체력을 3 회복시킨다.", "레벨 3\n플레이어 볼이 돌 아군에게 피해를 입히지만, 플레이어 체력을 4 회복시킨다."],
+      "image": "assets/images/passive/traitors_cowl.png",
+      "type": "basic",
+      "combination": null
+    },
+    {
+      "id": "turret",
+      "name": "포탑",
+      "description": ["레벨 1\n플레이어 주위를 떠다니며 2.0초마다 베이비볼을 발사한다.", "레벨 2\n플레이어 주위를 떠다니며 1.6초마다 베이비볼을 발사한다.", "레벨 3\n플레이어 주위를 떠다니며 1.2초마다 베이비볼을 발사한다."],
+      "image": "assets/images/passive/turret.png",
+      "type": "basic",
+      "combination": null
+    },
+    {
+      "id": "upturned_hatchet",
+      "name": "엎어진 도끼",
+      "description": ["레벨 1\n볼의 피해량이 20% 감소하지만, 반대편 끝에 튕겨나오면 80% 증가.", "레벨 2\n볼의 피해량이 15% 감소하지만, 반대편 끝에 튕겨나오면 90% 증가.", "레벨 3\n볼의 피해량이 10% 감소하지만, 반대편 끝에 튕겨나오면 100% 증가."],
+      "image": "assets/images/passive/upturned_hatchet.png",
+      "type": "basic",
+      "combination": null
+    },
+    {
+      "id": "vampiric_sword",
+      "name": "흡혈검",
+      "description": ["레벨 1\n적을 죽일 때마다 5의 체력을 회복한다. 대신 발사할 때마다 2의 피해를 입는다.[13]", "레벨 2\n적을 죽일 때마다 6의 체력을 회복한다. 대신 발사할 때마다 2의 피해를 입는다.", "레벨 3\n적을 죽일 때마다 7의 체력을 회복한다. 대신 발사할 때마다 2의 피해를 입는다."],
+      "image": "assets/images/passive/vampiric_sword.png",
+      "type": "basic",
+      "combination": null
+    },
+    {
+      "id": "voodoo_doll",
+      "name": "부두 인형",
+      "description": ["레벨 1\n저주받은 적은 10% 확률로 즉사한다.[저주]", "레벨 2\n저주받은 적은 15% 확률로 즉사한다.", "레벨 3\n저주받은 적은 20% 확률로 즉사한다."],
+      "image": "assets/images/passive/voodoo_doll.png",
+      "type": "basic",
+      "combination": null
+    },
+    {
+      "id": "wagon_wheel",
+      "name": "마차 바퀴",
+      "description": ["레벨 1\n볼이 벽을 칠 때마다, 다음 타격 피해량 30% 증가.", "레벨 2\n볼이 벽을 칠 때마다, 다음 타격 피해량 50% 증가.", "레벨 3\n볼이 벽을 칠 때마다, 다음 타격 피해량 70% 증가."],
+      "image": "assets/images/passive/wagon_wheel.png",
+      "type": "basic",
+      "combination": null
+    },
+    {
+      "id": "war_horn",
+      "name": "전쟁뿔나팔",
+      "description": ["레벨 1\n모든 베이비볼 추가 피해량 20%", "레벨 2\n모든 베이비볼 추가 피해량 35%", "레벨 3\n모든 베이비볼 추가 피해량 45%"],
+      "image": "assets/images/passive/war_horn.png",
+      "type": "basic",
+      "combination": null
+    },
+    {
+      "id": "wretched_onion",
+      "name": "고약한 양파",
+      "description": ["레벨 1\n2 타일 내 적들에게 초당 6-12의 피해를 입힌다.", "레벨 2\n2 타일 내 적들에게 초당 10-20의 피해를 입힌다.", "레벨 3\n3 타일 내 적들에게 초당 10-20의 피해를 입힌다."],
+      "image": "assets/images/passive/wretched_onion.png",
+      "type": "basic",
+      "combination": null
+    },
+    {
+      "id": "cornucopia",
+      "name": "풍요의 뿔",
+      "description": ["레벨 1\n베이비볼이 생성될 때마다 0-1개의 추가 베이비볼을 생성한다.", "레벨 2\n베이비볼이 생성될 때마다 0-2개의 추가 베이비볼을 생성한다.", "레벨 3\n베이비볼이 생성될 때마다 1-2개의 추가 베이비볼을 생성한다."],
+      "image": "assets/images/passive/cornucopia.png",
+      "type": "evolution",
+      "combination": ["baby_rattle", "war_horn"]
+    },
+    {
+      "id": "gracious_impaler",
+      "name": "우아한 관통상",
+      "description": ["레벨 1\n치명타 시 5% 확률로 적이 즉사한다.", "레벨 2\n치명타 시 8% 확률로 적이 즉사한다.", "레벨 3\n치명타 시 10% 확률로 적이 즉사한다."],
+      "image": "assets/images/passive/gracious_impaler.png",
+      "type": "evolution",
+      "combination": ["reachers_spear", "deadeyes_amulet"]
+    },
+    {
+      "id": "odiferous_shell",
+      "name": "악취의 껍질",
+      "description": ["레벨 1\n플레이어와 접촉한 적은 50% 확률로 즉사한다.", "레벨 2\n플레이어와 접촉한 적은 75% 확률로 즉사한다.", "레벨 3\n플레이어와 접촉한 적은 100% 확률로 즉사한다."],
+      "image": "assets/images/passive/odiferous_shell.png",
+      "type": "evolution",
+      "combination": ["wretched_onion","breastplate"]
+    },
+    {
+      "id": "phantom_regalia",
+      "name": "유령 휘장",
+      "description": ["레벨 1\n모든 볼이 필드 끝에 닿을 때까지 적을 관통하며, 50%의 추가 피해를 입힌다.", "레벨 2\n모든 볼이 필드 끝에 닿을 때까지 적을 관통하며, 75%의 추가 피해를 입힌다.", "레벨 3\n모든 볼이 필드 끝에 닿을 때까지 적을 관통하며, 100%의 추가 피해를 입힌다."],
+      "image": "assets/images/passive/phantom_regalia.png",
+      "type": "evolution",
+      "combination": ["ethereal_cloak", "ghostly_corset"]
+    },
+    {
+      "id": "soul_reaver",
+      "name": "영혼 약탈",
+      "description": ["레벨 1\n적 사망 시 1의 체력 회복. 최대 체력을 30% 효율로 초과해 회복할 수 있다.", "레벨 2\n적 사망 시 1의 체력 회복. 최대 체력을 40% 효율로 초과해 회복할 수 있다.", "레벨 3\n적 사망 시 1의 체력 회복. 최대 체력을 50% 효율로 초과해 회복할 수 있다."],
+      "image": "assets/images/passive/soul_reaver.png",
+      "type": "evolution",
+      "combination": ["vampiric_sword", "everflowing_goblet"]
+    },
+    {
+      "id": "tormenters_mask",
+      "name": "고문 기술자의 가면",
+      "description": ["레벨 1\n모든 적이 플레이어 발견 시 10% 확률로 즉사한다.", "레벨 2\n모든 적이 플레이어 발견 시 15% 확률로 즉사한다.", "레벨 3\n모든 적이 플레이어 발견 시 20% 확률로 즉사한다."],
+      "image": "assets/images/passive/tormenters_mask.png",
+      "type": "evolution",
+      "combination": ["spiked_collar", "crown_of_thorns"]
+    },
+    {
+      "id": "wings_of_the_anointed",
+      "name": "구세주의 날개",
+      "description": ["레벨 1\n볼은 40%, 플레이어는 20% 더 빨리 움직인다. 플레이어는 환경 요소에 영향을 받지 않는다.", "레벨 2\n볼은 50%, 플레이어는 25% 더 빨리 움직인다. 플레이어는 환경 요소에 영향을 받지 않는다.", "레벨 3\n볼은 60%, 플레이어는 30% 더 빨리 움직인다. 플레이어는 환경 요소에 영향을 받지 않는다."],
+      "image": "assets/images/passive/wings_of_the_anointed.png",
+      "type": "evolution",
+      "combination": ["radiant_feather", "fleet_feet"]
+    },
+    {
+      "id": "deadeyes_cross",
+      "name": "명사수의 십자가",
+      "description": ["레벨 1\n치명타 확률 60% 상승", "레벨 2\n치명타 확률 80% 상승", "레벨 3\n치명타 확률 100% 상승"],
+      "image": "assets/images/passive/deadeyes_cross.png",
+      "type": "evolution",
+      "combination": ["ruby_hilted_dagger", "diamond_hilted_dagger", "sapphire_hilted_dagger", "emerald_hilted_dagger"]
+    }
+  ]
+}

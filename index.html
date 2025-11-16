@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BALL x PIT 조합표</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .nav-menu {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+        }
+        .nav-menu ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+        }
+        .nav-menu li {
+            display: inline;
+        }
+        .nav-menu a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 8px 16px;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+        .nav-menu a:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+        .nav-menu a.active {
+            background: rgba(255, 255, 255, 0.3);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <nav class="nav-menu">
+            <ul>
+                <li><a href="index.html" class="active">볼 조합표</a></li>
+                <li><a href="passives.html">패시브</a></li>
+            </ul>
+        </nav>
+        
+        <header>
+            <h1>BALL x PIT 조합표</h1>
+            <p>볼을 hover하면 설명을 확인할 수 있습니다.</p>
+        </header>
+        
+        <div class="balls-grid" id="ballsGrid">
+            <!-- 조합표가 여기에 동적으로 렌더링됩니다 -->
+        </div>
+        
+        <div class="special-combinations" id="specialCombinations">
+            <!-- 특수 조합이 여기에 동적으로 렌더링됩니다 -->
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+
